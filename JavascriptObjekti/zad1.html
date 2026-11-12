@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>zad1</title>
+</head>
+<body>
+  <p id="ispis">0</p>
+  <button id="plus">+</button>
+  <button id="minus">-</button>
+  <button id="reset">Reset</button>
+
+  <script>
+    let ispis = document.getElementById("ispis");
+    let plus = document.getElementById("plus");
+    let minus = document.getElementById("minus");
+    let reset = document.getElementById("reset");
+
+    let br = 0;
+    plus.addEventListener("click", function(){
+        br++; 
+        ispis.textContent = br;
+    })
+    minus.addEventListener("click", function(){
+      br--;
+      ispis.textContent = br;
+    })
+    reset.addEventListener("click", function(){
+      br = 0;
+      ispis.textContent = br;
+    })
+  </script>
+</body>
+</html>
