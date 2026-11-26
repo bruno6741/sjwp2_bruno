@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    *{
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    body{
+      background-color: #ff414b ;
+    }
+    li {
+      border: 3px solid white;
+      width: 100px;
+      margin: 10px 0;
+      cursor: pointer;
+    }
+
+    li:hover {
+      text-decoration: line-through;
+    }
+  </style>
+</head>
+<body>
+  <button id="btn">Add</button>
+  <input type="text" id="inp">
+  <ul id="list"></ul>
+
+  <script>
+    let a = document.getElementById("btn");
+    let b = document.getElementById("inp");
+    let c = document.getElementById("list")
+
+    a.addEventListener("click", function(){
+      if (b.value.trim() === "") {
+        return;
+      }
+      let newElement = document.createElement("li");
+
+      newElement.textContent = b.value;
+
+      c.appendChild(newElement);
+
+      b.value = "";
+
+
+      newElement.addEventListener("click", function() {
+        newElement.remove();
+      });
+
+    })
+  </script>
+</body>
+</html>

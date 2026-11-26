@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    *{
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    body{
+      background-color: #ff414b ;
+    }
+    .btn{
+      font-size: 20px;
+      border-radius: 20px;
+      height: 40px;
+      box-sizing: border-box;
+      text-align: center;
+    }
+    .naslov{
+      font-size: 50px;
+      box-sizing: border-box;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1 class="naslov">background color changer</h1>
+  <button id="chng" class="btn">Change backgound</button>
+
+  <script>
+    let a = document.getElementById("chng");
+    let b = false;
+
+    a.addEventListener("click", function(){
+      if(!b){ 
+        document.body.style.backgroundColor = "cyan";
+        b = true;
+      }
+      else if(b){
+        document.body.style.backgroundColor = "";
+        b = false;
+      }
+    })
+  </script>
+</body>
+</html>
